@@ -27,6 +27,7 @@
       --accent-cyan: #00e5ff;
       --accent-blue: #0d6efd;
       --accent-nissan: #ff334b;
+      --accent-seminuevos: #fbbf24;
       --accent-green: #25d366;
       --text-white: #ffffff;
       --text-dim: #94a3b8;
@@ -473,15 +474,36 @@
       color: #ffffff;
     }
 
-    /* ESTILO ESPECÍFICO: SEMINUEVOS (OCULTO POR DEFECTO) */
+    /* ESTILO ESPECÍFICO: AUTOS SEMINUEVOS */
     .btn-seminuevos {
-      background: rgba(255, 255, 255, 0.03);
-      border-color: rgba(255, 255, 255, 0.15);
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.09) 0%, rgba(15, 23, 42, 0.8) 100%);
+      border-color: rgba(251, 191, 36, 0.38);
+    }
+
+    .btn-seminuevos:hover {
+      border-color: var(--accent-seminuevos);
+      box-shadow: 0 12px 35px rgba(251, 191, 36, 0.25);
     }
 
     .btn-seminuevos .btn-icon-box {
-      background: rgba(255, 255, 255, 0.08);
-      color: #e2e8f0;
+      background: rgba(251, 191, 36, 0.15);
+      border: 1px solid rgba(251, 191, 36, 0.38);
+      color: var(--accent-seminuevos);
+    }
+
+    .btn-seminuevos:hover .btn-icon-box {
+      background: var(--accent-seminuevos);
+      color: #050811;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.6);
+    }
+
+    .btn-seminuevos .btn-badge-tag {
+      color: var(--accent-seminuevos);
+    }
+
+    .btn-seminuevos:hover .btn-arrow-right {
+      background: var(--accent-seminuevos);
+      color: #050811;
     }
 
     /* PILLS DE BENEFICIOS / TECNOLOGÍA EN EL FOOTER DE LA TARJETA */
@@ -620,18 +642,14 @@
           </div>
         </a>
 
-        <!-- ================================================================= -->
-        <!-- 🏷️ 3. AUTOS SEMINUEVOS (OCULTO POR EL MOMENTO)                    -->
-        <!-- Para activarlo: cambia style="display: none;" por                 -->
-        <!-- style="display: flex;" o simplemente retira ese estilo en línea. -->
-        <!-- ================================================================= -->
-        <a href="https://lfmtz.github.io/catalogo-seminuevos/" class="portal-card-btn btn-seminuevos" style="display: none;" id="btnSeminuevos">
+        <!-- 🏷️ 3. AUTOS SEMINUEVOS -->
+        <a href="https://seminuevos-catalogo.netlify.app/?utm_source=whatsapp&utm_medium=CARTERA&utm_campaign=WHATS_TARJETA_PRESENTACION_CARTERA&utm_content=BD_CARTERA" class="portal-card-btn btn-seminuevos" id="btnSeminuevos">
           <div class="btn-left">
             <div class="btn-icon-box">
               <i class="fa-solid fa-tags"></i>
             </div>
             <div class="btn-texts">
-              <span class="btn-badge-tag" style="color:#cbd5e1;">Multimarca</span>
+              <span class="btn-badge-tag">Multimarca</span>
               <span class="btn-main-title">Autos Seminuevos</span>
               <span class="btn-sub-desc">Unidades garantizadas con entrega rápida</span>
             </div>
